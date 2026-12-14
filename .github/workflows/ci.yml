@@ -1,0 +1,28 @@
+name: Verilator 5 + cocotb Lite CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  lint-and-smoke:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Verilator 5 and cocotb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator make g++ python3-pip
+          python3 -m pip install --break-system-packages cocotb==1.9.2
+
+      - name: Run Verilator 5 Lint (-Wall --assert)
+        run: make lint
+
+      - name: Run cocotb APB3 Smoke Test
+        run: make test
+
+      - name: Run C++ Throughput Benchmark
+        run: make bench
