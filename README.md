@@ -77,26 +77,25 @@ Measured directly via `make lint && make test && make bench` on the reference en
 
 ---
 
-## Free OSS Lite vs. Paid Pro Framework
+## Free OSS Lite vs. Commercial Pro Suites (Save 2–3 Weeks / $10,000+ USD)
 
-`verilator5-ci-lite` gives you a clean, MIT-licensed starting point. When you are ready to offload nightly & PR regressions from expensive commercial EDA seats onto production Linux / GitHub Actions CI without spending 2–3 weeks building infrastructure from scratch, upgrade to the **Verilator 5 + UVM/cocotb Production CI Verification Framework**:
+`verilator5-ci-lite` gives you a clean, MIT-licensed starting point. Building production-grade bus VIPs, Verilator 5.020 SVA negative-test gates, multi-clock CDC verification, and LCOV CI pipelines from scratch typically consumes **2–3 engineering weeks ($10,000+ USD in senior DV labor)**.
 
-| Capability | Free OSS Lite (`verilator5-ci-lite`) | Paid Pro — Solo ($99 USD) / Corporate ($249 USD) |
-|---|---|---|
-| **License & Seats** | MIT (Free, open source) | **Solo ($99)**: 1 engineer, commercial use<br>**Corporate ($249)**: up to 10 engineers, unlimited org CI runners, async PO/Invoice ready |
-| **RTL & Bus Topology** | Single minimal 0-wait APB3 register slave | **Full AXI4-Lite ↔ Dual-APB3 Bridge + CSR Slave + Variable-Wait Fault Slave** |
-| **Verification VIP & Scoreboard** | 1 basic cocotb smoke test | **Production AXI4-Lite Master VIP** (async AW/W skew, B/R backpressure, `WSTRB` byte-masking, `SLVERR`/`DECERR`) + **Golden Reference Scoreboard** + multi-seed stress tests |
-| **APB3 Wait-State & Fault Modeling** | Fixed `pready = 1'b1` | **0–15 cycle LFSR random `PREADY` wait states & `PSLVERR` propagation** |
-| **Verilator 5.020 SVA Workaround + Negative Suite** | Not included | **8-rule SVA-compat protocol checker** (`sva_compat_checkers.sv`) + **8/8 automated negative fault-injection regression** (0 false positives) |
-| **Multi-Run Coverage CI Gate** | Not included | **Automated `.dat` merge → LCOV `.info` export (`verilator_coverage --write-info`) → fail-fast threshold gate** (96.5% verified line coverage + self-test) |
-| **Benchmarking & Telemetry** | 3-point APB3 C++ throughput script | **Full AXI4-Lite/APB3 FST × Thread scaling benchmark harness + JSON telemetry** |
-| **GitHub Actions CI** | Basic lint + smoke + bench workflow | **End-to-end production CI gate with coverage & negative SVA artifact uploads** |
+Both commercial tiers are priced **under $500 USD** for frictionless **corporate credit card instant approval**, include **unlimited internal CI/CD runners** (Corporate tier), and support **async PO / Corporate Invoice** workflows with zero license daemons or telemetry:
 
-### Upgrade to Production CI Verification Framework
+| Capability | Free OSS Lite (`verilator5-ci-lite`) | Pro #1: AXI4-Lite/APB3 CI Framework (`$99` Solo / `$249` Corp) | Pro #2: AXI4-Stream + SG-DMA + Multi-Clock CDC Suite (`$149` Solo / `$349` Corp) |
+|---|---|---|---|
+| **License & CI Seats** | MIT (Free, OSS) | **Solo ($99)**: 1 engineer<br>**Corp ($249)**: team + **unlimited internal CI runners**, Invoice/PO ready | **Solo ($149)**: 1 engineer<br>**Corp ($349)**: **unlimited team & internal CI runners**, royalty-free RTL, Invoice/PO ready |
+| **RTL & Bus Architecture** | 0-wait APB3 reg slave | AXI4-Lite ↔ Dual-APB3 Bridge + CSR + Variable-Wait Fault Slave | **Chained Scatter-Gather DMA** (async AW/W AXI4-Lite CSR, fractional `TKEEP`/`TLAST`, W1C error IRQ) + **2-FF Gray Async CDC FIFO** + **Rollback + 0-Bubble Skid Packet FIFO** |
+| **Verification & Scoreboard** | 1 basic cocotb smoke test | AXI4-Lite Master VIP + Golden Scoreboard + multi-seed stress | **Bi-directional non-integer clock ratio & phase-drift cocotb suite** (100+ pkts / 16KB+, bit-exact Golden Scoreboard, automated JSON telemetry) |
+| **Native SVA & Negative Suite** | Not included | 8-rule SVA-compat checker + 8/8 automated fault injection | **Verilator 5.020 native concurrent SVA (`--assert`)** + **6+ `+define+BUG_*` runtime-verified negative regressions** (0 false positives) |
+| **Coverage & Telemetry** | 3-point C++ bench | Multi-run `.dat` merge → LCOV `.info` CI gate (96.5% line cov) | Automated primary telemetry JSON (`cycles_per_sec`, stream efficiency, rollback & SVA matrix) |
 
-Save 80–120 hours of DV infrastructure bring-up and shift PR/nightly regressions onto zero-license-fee Verilator 5 CI runners:
+### Commercial Pro Licensing & Corporate Procurement (<$500 Instant Card / Invoice)
 
-👉 **[Get Verilator 5 + UVM/cocotb Production CI Verification Framework — Solo $99 / Corporate $249 USD](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator5_ci_lite)**
+- **Instant Purchase (Pro #1 — Solo $99 / Corporate $249 USD):** [Verilator 5 Production CI Verification Framework](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro#sec-pricing)
+- **Corporate Team, Unlimited CI Runners, PO/Invoice & Pro #2 Suite ($149 Solo / $349 Corporate USD):** [Corporate Licensing & Procurement Desk](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro&utm_content=corporate_suite#sec-pricing)
+- **Sponsor Open-Source Maintenance:** [Sponsor `@bikabun09` on GitHub Sponsors](https://github.com/sponsors/bikabun09)
 
 ---
 
