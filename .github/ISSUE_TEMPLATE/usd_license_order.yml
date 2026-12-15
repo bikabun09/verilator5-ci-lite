@@ -1,0 +1,64 @@
+name: "USD Commercial License Order / Async Invoice Request"
+description: "Order Solo Pro ($99 / $149 USD) or Corporate Team ($249 / $349 USD) commercial verification suites or request an async PDF Invoice / PO (zero sales calls)."
+title: "[USD Order] "
+labels: ["order-usd"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Zero-Meeting Async USD Order & Corporate Invoice Portal
+        Submit this form to receive a direct USD Stripe/Gumroad checkout link or PDF Invoice/PO + verified release archive (`verilator-ci-framework-v1.0.0.tar.gz` or `axi4-stream-dma-verilator-pro-v1.0.0.tar.gz`) with SHA-256 verification. All prices are one-time USD payments (no subscription, zero telemetry, zero GPL).
+  - type: input
+    id: product_sku
+    attributes:
+      label: "Product SKU"
+      description: "Auto-filled from landing page CTA (VERILATOR-CI-PRO-V1 or AXI4S-DMA-CDC-PRO-V1)"
+      placeholder: "VERILATOR-CI-PRO-V1"
+    validations:
+      required: true
+  - type: input
+    id: license_tier
+    attributes:
+      label: "License Tier & USD Price"
+      description: "Auto-filled from landing page CTA ($99 / $249 / $149 / $349 USD one-time)"
+      placeholder: "Corporate Team ($249 USD)"
+    validations:
+      required: true
+  - type: dropdown
+    id: payment_method
+    attributes:
+      label: "Preferred USD Fulfillment Method"
+      options:
+        - "Direct USD Card Checkout Link (Gumroad / Stripe)"
+        - "Async PDF Invoice / Corporate Purchase Order (USD)"
+        - "Corporate Card + VAT/Tax ID Receipt"
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: "Company / Legal Entity Name (or Individual Name for Solo Pro)"
+      placeholder: "Acme Silicon Inc."
+    validations:
+      required: true
+  - type: input
+    id: delivery_contact
+    attributes:
+      label: "Delivery Email (or leave blank to coordinate privately)"
+      placeholder: "dv-procurement@example.com"
+    validations:
+      required: false
+  - type: input
+    id: utm_ref
+    attributes:
+      label: "Attribution Reference (Auto-filled)"
+      placeholder: "en_lp|pricing_corp|verilator_ci_pro"
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Optional PO / Tax ID / Air-Gapped Delivery Notes"
+      placeholder: "Include optional Tax/VAT ID, PO number, or SHA-256 verification requirements."
+    validations:
+      required: false
