@@ -87,15 +87,15 @@ Both commercial tiers are priced **under $500 USD** for frictionless **corporate
 |---|---|---|---|
 | **License & CI Seats** | MIT (Free, OSS) | **Solo ($99)**: 1 engineer<br>**Corp ($249)**: team + **unlimited internal CI runners**, Invoice/PO ready | **Solo ($149)**: 1 engineer<br>**Corp ($349)**: **unlimited team & internal CI runners**, royalty-free RTL, Invoice/PO ready |
 | **RTL & Bus Architecture** | 0-wait APB3 reg slave | AXI4-Lite ↔ Dual-APB3 Bridge + CSR + Variable-Wait Fault Slave | **Chained Scatter-Gather DMA** (async AW/W AXI4-Lite CSR, fractional `TKEEP`/`TLAST`, W1C error IRQ) + **2-FF Gray Async CDC FIFO** + **Rollback + 0-Bubble Skid Packet FIFO** |
-| **Verification & Scoreboard** | 1 basic cocotb smoke test | AXI4-Lite Master VIP + Golden Scoreboard + multi-seed stress | **Bi-directional non-integer clock ratio & phase-drift cocotb suite** (100+ pkts / 16KB+, bit-exact Golden Scoreboard, automated JSON telemetry) |
-| **Native SVA & Negative Suite** | Not included | 8-rule SVA-compat checker + 8/8 automated fault injection | **Verilator 5.020 native concurrent SVA (`--assert`)** + **6+ `+define+BUG_*` runtime-verified negative regressions** (0 false positives) |
+| **Verification & Scoreboard** | 1 basic cocotb smoke test | AXI4-Lite Master VIP + Golden Scoreboard + multi-seed stress | **Bi-directional non-integer clock ratio & phase-drift cocotb suite** (`120` pkts / `59,140 B`, `22,561`-cycle CDC stalls, bit-exact Golden Scoreboard) |
+| **Native SVA & Negative Suite** | Not included | 8-rule SVA-compat checker + 8/8 automated fault injection | **Verilator 5.020 native concurrent SVA (`--assert`)** + **11/11 `+define+BUG_*` runtime-verified negative regressions** (0 false positives) |
 | **Coverage & Telemetry** | 3-point C++ bench | Multi-run `.dat` merge → LCOV `.info` CI gate (96.5% line cov) | Automated primary telemetry JSON (`cycles_per_sec`, stream efficiency, rollback & SVA matrix) |
 
 ### Commercial Pro Licensing & Corporate Procurement (<$500 Instant Card / Invoice)
 
-- **Instant Purchase (Pro #1 — Solo $99 / Corporate $249 USD):** [Verilator 5 Production CI Verification Framework](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro#sec-pricing)
-- **Corporate Team, Unlimited CI Runners, PO/Invoice & Pro #2 Suite ($149 Solo / $349 Corporate USD):** [Corporate Licensing & Procurement Desk](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro&utm_content=corporate_suite#sec-pricing)
-- **Sponsor Open-Source Maintenance:** [Sponsor `@bikabun09` on GitHub Sponsors](https://github.com/sponsors/bikabun09)
+- **Pro #1 — AXI4-Lite/APB3 Production CI Framework ($99 Solo / $249 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro) · [Direct Gumroad Checkout (Solo $99 / Corp $249)](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro)
+- **Pro #2 — AXI4-Stream + SG-DMA + Multi-Clock CDC Suite ($149 Solo / $349 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro) · [Direct Gumroad Checkout (Solo $149 / Corp $349)](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro)
+- **Async Corporate USD Invoice / PO Request (Zero Sales Calls):** [Open USD License Order Form](https://github.com/bikabun09/verilator5-ci-lite/issues/new?template=usd_license_order.yml)
 
 ---
 

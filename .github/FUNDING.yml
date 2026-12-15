@@ -1,2 +1,4 @@
-# Support open-source Verilator 5 CI tooling & templates
-github: [bikabun09]
+# Support open-source Verilator 5 CI tooling & commercial Pro suites (USD)
+custom:
+  - "https://bikabun.gumroad.com/l/vorwzn"
+  - "https://bikabun.gumroad.com/l/hystft"
