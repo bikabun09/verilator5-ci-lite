@@ -77,7 +77,7 @@ Measured directly via `make lint && make test && make bench` on the reference en
 
 ---
 
-## Free OSS Lite vs. Commercial Pro Suites (Save 2–3 Weeks / $10,000+ USD)
+## Free OSS Lite vs. Commercial Pro Suites
 
 `verilator5-ci-lite` gives you a clean, MIT-licensed starting point. Building production-grade bus VIPs, Verilator 5.020 SVA negative-test gates, multi-clock CDC verification, and LCOV CI pipelines from scratch typically consumes **2–3 engineering weeks ($10,000+ USD in senior DV labor)**.
 
@@ -95,6 +95,7 @@ Both commercial tiers are priced **under $500 USD** for frictionless **corporate
 
 - **Pro #1 — AXI4-Lite/APB3 Production CI Framework ($99 Solo / $249 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro) · [Direct Gumroad Checkout (Solo $99 / Corp $249)](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro)
 - **Pro #2 — AXI4-Stream + SG-DMA + Multi-Clock CDC Suite ($149 Solo / $349 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro) · [Direct Gumroad Checkout (Solo $149 / Corp $349)](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro)
+- **All-in-One Bundle — Pro #1 + Pro #2 ($199 Solo — save $49 / $499 Corporate — save $99 USD):** [Direct Gumroad Checkout (Solo $199 / Corp $499)](https://bikabun.gumroad.com/l/egoafz?utm_source=github&utm_medium=readme&utm_campaign=all_in_one_bundle) *(stays under $500 corporate card threshold, unlimited internal CI runners)*
 - **Async Corporate USD Invoice / PO Request (Zero Sales Calls):** [Open USD License Order Form](https://github.com/bikabun09/verilator5-ci-lite/issues/new?template=usd_license_order.yml)
 
 ---
