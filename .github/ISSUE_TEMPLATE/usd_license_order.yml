@@ -1,5 +1,5 @@
 name: "USD Commercial License Order / Async Invoice Request"
-description: "Order Solo Pro ($99 / $149 USD) or Corporate Team ($249 / $349 USD) commercial verification suites or request an async PDF Invoice / PO (zero sales calls)."
+description: "Order Solo Pro ($99 / $149 / $199 USD) or Corporate Team ($249 / $349 / $499 USD) commercial verification suites or request an async PDF Invoice / PO (zero sales calls)."
 title: "[USD Order] "
 labels: ["order-usd"]
 body:
@@ -7,12 +7,12 @@ body:
     attributes:
       value: |
         ### Zero-Meeting Async USD Order & Corporate Invoice Portal
-        Submit this form to receive a direct USD Stripe/Gumroad checkout link or PDF Invoice/PO + verified release archive (`verilator-ci-framework-v1.0.0.tar.gz` or `axi4-stream-dma-verilator-pro-v1.0.0.tar.gz`) with SHA-256 verification. All prices are one-time USD payments (no subscription, zero telemetry, zero GPL).
+        Submit this form to receive a direct USD Stripe/Gumroad checkout link or PDF Invoice/PO + verified release archive (`verilator-ci-framework-v1.0.0.tar.gz`, `axi4-stream-dma-verilator-pro-v1.0.0.tar.gz`, or both for the All-in-One Bundle) with SHA-256 verification. All prices are one-time USD payments (no subscription, zero telemetry, zero GPL).
   - type: input
     id: product_sku
     attributes:
       label: "Product SKU"
-      description: "Auto-filled from landing page CTA (VERILATOR-CI-PRO-V1 or AXI4S-DMA-CDC-PRO-V1)"
+      description: "Auto-filled from landing page CTA (VERILATOR-CI-PRO-V1, AXI4S-DMA-CDC-PRO-V1, or ALL-IN-ONE-BUNDLE-V1)"
       placeholder: "VERILATOR-CI-PRO-V1"
     validations:
       required: true
@@ -20,7 +20,7 @@ body:
     id: license_tier
     attributes:
       label: "License Tier & USD Price"
-      description: "Auto-filled from landing page CTA ($99 / $249 / $149 / $349 USD one-time)"
+      description: "Auto-filled from landing page CTA ($99 / $249 / $149 / $349 / $199 / $499 USD one-time)"
       placeholder: "Corporate Team ($249 USD)"
     validations:
       required: true
