@@ -112,3 +112,5 @@ Both commercial tiers are priced **under $500 USD** for frictionless **corporate
 ## License
 
 This repository (`verilator5-ci-lite`) is released under the [MIT License](LICENSE).
+
+**Async spot support (cap: 2 slots):** Verilator 5 CI setup & RTL audit sprint — [Gumroad $299](https://bikabun.gumroad.com/l/qgnhky) / [BOOTH ¥39,800](https://pepesoft.booth.pm/items/9463780)
