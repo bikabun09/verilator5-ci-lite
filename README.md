@@ -8,6 +8,15 @@
 
 Get a zero-warning Verilator 5 lint gate, a working cocotb APB3 smoke test, a GitHub Actions Ubuntu CI workflow, and a standalone C++ throughput benchmark running in under 60 seconds—with zero commercial EDA simulator licenses.
 
+> **Need production-ready AXI4 / SG-DMA / CDC / SVA CI verification out of the box?**
+> Skip 2–3 weeks of boilerplate with our zero-daemon, Verilator 5.020-verified commercial suites (all priced **under $500** for instant corporate card approval):
+> - **All-in-One Bundle ($199 Solo / $499 Corporate — unlimited internal CI runners):** [Checkout on Gumroad](https://bikabun.gumroad.com/l/egoafz?utm_source=github&utm_medium=readme_top&utm_campaign=all_in_one_bundle)
+> - **Pro #3 — `rtl-verify Pro` (SVA/Coverage CI Audit Suite, $149 / $399):** [Benchmarks & LP](https://dev-automation-portfolio.pages.dev/rtl_verify_pro_en?utm_source=github&utm_medium=readme_top&utm_campaign=rtl_verify_pro) · [Gumroad](https://bikabun.gumroad.com/l/uojpe?utm_source=github&utm_medium=readme_top&utm_campaign=rtl_verify_pro)
+> - **Pro #2 — AXI4-Stream + SG-DMA + CDC Suite ($149 / $349):** [LP](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro) · [Gumroad](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro)
+> - **Pro #1 — AXI4-Lite/APB3 CI Framework ($99 / $249):** [LP](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro) · [Gumroad](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro)
+> - **Japanese Practical Handbook (Zenn Book, ¥2,900):** [Verilator 5 + UVM + cocotb 実務ハンドブック](https://zenn.dev/bikabun06/books/verilator5-uvm-cocotb-handbook)
+
+
 ---
 
 ## 1-Command Quickstart
