@@ -14,7 +14,8 @@ Get a zero-warning Verilator 5 lint gate, a working cocotb APB3 smoke test, a Gi
 > - **Pro #3 — `rtl-verify Pro` (SVA/Coverage CI Audit Suite, $149 / $399):** [Benchmarks & LP](https://dev-automation-portfolio.pages.dev/rtl_verify_pro_en?utm_source=github&utm_medium=readme_top&utm_campaign=rtl_verify_pro) · [Gumroad](https://bikabun.gumroad.com/l/uojpe?utm_source=github&utm_medium=readme_top&utm_campaign=rtl_verify_pro)
 > - **Pro #2 — AXI4-Stream + SG-DMA + CDC Suite ($149 / $349):** [LP](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro) · [Gumroad](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro)
 > - **Pro #1 — AXI4-Lite/APB3 CI Framework ($99 / $249):** [LP](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro) · [Gumroad](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro)
-> - **Japanese Practical Handbook (Zenn Book, ¥2,900):** [Verilator 5 + UVM + cocotb 実務ハンドブック](https://zenn.dev/bikabun06/books/verilator5-uvm-cocotb-handbook)
+> - **Spot RTL Audit & CI Setup ($299, 2 slots, best-effort 5–7 business days):** [Gumroad](https://bikabun.gumroad.com/l/qgnhky?utm_source=github&utm_medium=readme_top&utm_campaign=spot_audit_en)
+> - **Japanese Practical Handbook (Zenn Book, ¥2,900):** [Verilator 5 + UVM + cocotb 実務ハンドブック](https://zenn.dev/bikabun06/books/verilator5-uvm-cocotb-handbook?utm_source=github&utm_medium=readme_top&utm_campaign=zenn_verilator_book)
 
 
 ---
@@ -104,7 +105,9 @@ Both commercial tiers are priced **under $500 USD** for frictionless **corporate
 
 - **Pro #1 — AXI4-Lite/APB3 Production CI Framework ($99 Solo / $249 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro) · [Direct Gumroad Checkout (Solo $99 / Corp $249)](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme&utm_campaign=verilator_ci_pro)
 - **Pro #2 — AXI4-Stream + SG-DMA + Multi-Clock CDC Suite ($149 Solo / $349 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro) · [Direct Gumroad Checkout (Solo $149 / Corp $349)](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme&utm_campaign=axi4s_dma_pro)
+- **Pro #3 — `rtl-verify Pro` (SVA/Coverage CI Audit Suite, $149 Solo / $399 Corporate USD):** [Landing Page & Benchmarks](https://dev-automation-portfolio.pages.dev/rtl_verify_pro_en?utm_source=github&utm_medium=readme&utm_campaign=rtl_verify_pro) · [Direct Gumroad Checkout (Solo $149 / Corp $399)](https://bikabun.gumroad.com/l/uojpe?utm_source=github&utm_medium=readme&utm_campaign=rtl_verify_pro)
 - **All-in-One Bundle — Pro #1 + Pro #2 ($199 Solo — save $49 / $499 Corporate — save $99 USD):** [Direct Gumroad Checkout (Solo $199 / Corp $499)](https://bikabun.gumroad.com/l/egoafz?utm_source=github&utm_medium=readme&utm_campaign=all_in_one_bundle) *(stays under $500 corporate card threshold, unlimited internal CI runners)*
+- **Spot RTL Audit & Verilator 5 CI Setup ($299 USD, 2 slots, best-effort 5–7 business days):** [Direct Gumroad Checkout ($299)](https://bikabun.gumroad.com/l/qgnhky?utm_source=github&utm_medium=readme&utm_campaign=spot_audit_en)
 - **Async Corporate USD Invoice / PO Request (Zero Sales Calls):** [Open USD License Order Form](https://github.com/bikabun09/verilator5-ci-lite/issues/new?template=usd_license_order.yml)
 
 ---
