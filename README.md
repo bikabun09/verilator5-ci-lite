@@ -21,6 +21,19 @@ Get a zero-warning Verilator 5 lint gate, a working cocotb APB3 smoke test, a Gi
 
 ---
 
+
+## Open RTL Sign-Off Benchmark Corpus (Zero-AI, 100% Offline)
+
+Reproducible baseline measurements using Verilator 5 + Yosys + SymbiYosys (Bitwuzla) + SARIF 2.1.0 with **zero cloud LLMs and zero external API calls**:
+
+| Target OSS IP (Commit) | Scope | Scan Time | Raw Findings | Verified Real Issues | Formal (depth=20, Bitwuzla) | Full Write-Up |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| `alexforencich/verilog-axis` | 31 RTL files | < 20s | 27 warnings | Triaged (idioms separated) | Auto-bound SVA BMC + Cover PASS | [Dev.to Report](https://dev.to/bikabun09/auditing-alex-forencichs-verilog-axis-offline-31-files-27-lint-warnings-auto-bound-formal-4io5) |
+| `alexforencich/verilog-ethernet` (`77320a9`) | 98 RTL files | 60.9s | 352 (2 err / 350 warn) | **4 substantive** (`ssio_sdr_in_diff.v:104`, `ptp_td_leaf.v:164`, `ptp_td_rel2tod.v:127`) / 348 `PINMISSING` FPs | `eth_axis_rx` 1.58s PASS, `eth_axis_tx` 0.63s PASS, `eth_arb_mux` 0.54s PASS w/ `--extra-rtl`; `arp` hit Yosys `lfsr.v:273` unroll cap (tool FP) | [Dev.to Report](https://dev.to/bikabun09/auditing-alex-forencichs-verilog-ethernet-offline-98-files-352-lint-findings-triaged-down-to-4-1ca1) |
+| `pulp-platform/common_cells` (`7bc4cf9`) | 170 SV files | Probe | 414 | Requires Bender `+incdir+` filelist (`assertions.svh`) | Standalone boundary documented | Included in Ethernet report |
+
+- **1-Page `< $500` Corporate Expense & Air-Gap InfoSec Sheet**: [Download `.txt`](https://dev-automation-portfolio.pages.dev/assets/corporate_expense_airgap_kit.txt)
+
 ## 1-Command Quickstart
 
 ### Prerequisites (Ubuntu 24.04 / Debian)
