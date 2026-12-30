@@ -145,3 +145,11 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 - **Case Study (98-file audit)**: [verilog-ethernet Offline Audit](https://dev-automation-portfolio.pages.dev/case_study_verilog_ethernet_audit_en?utm_source=github_verilator5_ci_lite&utm_medium=readme&utm_campaign=case_study)
 - **Corporate Expense Kit (<$500)**: [docs/CORPORATE_EXPENSE_JUSTIFICATION.md](docs/CORPORATE_EXPENSE_JUSTIFICATION.md)
 - **All-in-One Corporate Bundle ($499 USD)**: https://bikabun.gumroad.com/l/egoafz?utm_source=github_verilator5_ci_lite&utm_medium=readme&utm_campaign=all_in_one_corp
+
+## SARIF 2.1.0 Code Scanning & `.vlt` Waiver Templates
+
+- Self-hosted template: `templates/offline-verilator-sarif-template.yml`
+- Starter waiver policy: `templates/verilator_waivers_starter.vlt`
+- Setup guide: `docs/GITHUB_ACTIONS_SARIF_GUIDE.md`
+- Free browser log &rarr; SARIF converter: [verilator_sarif_viewer_en](https://dev-automation-portfolio.pages.dev/verilator_sarif_viewer_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
+- Turnkey commercial offline suite ($199 / $499 USD): [All-in-One Air-Gapped RTL Bundle](https://dev-automation-portfolio.pages.dev/all_in_one_bundle_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme_bundle)

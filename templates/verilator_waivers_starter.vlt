@@ -1,0 +1,6 @@
+`verilator_config
+// Starter waiver baseline for intentional Verilog-2001 idioms.
+// Always scope waivers narrowly by file and line number.
+// Example:
+// lint_off -rule BLKSEQ -file "*/axis_async_fifo.v" -lines 424
+// lint_off -rule PINMISSING -file "*/axis_cobs_encode.v" -lines 126
