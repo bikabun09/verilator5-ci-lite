@@ -153,3 +153,10 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 - Setup guide: `docs/GITHUB_ACTIONS_SARIF_GUIDE.md`
 - Free browser log &rarr; SARIF converter: [verilator_sarif_viewer_en](https://dev-automation-portfolio.pages.dev/verilator_sarif_viewer_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
 - Turnkey commercial offline suite ($199 / $499 USD): [All-in-One Air-Gapped RTL Bundle](https://dev-automation-portfolio.pages.dev/all_in_one_bundle_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme_bundle)
+
+## AXI4-Stream Handshake SVA Lite
+
+- Working example: `examples/axi4_stream_sva_lite/` (`axis_handshake_sva.sv`, `Makefile`, `README.md`)
+- Free CDC / `.vlt` generator: [cdc_fifo_bug_triage_en](https://dev-automation-portfolio.pages.dev/cdc_fifo_bug_triage_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
+- `verilog-axis` 31-file audit: [case_study_verilog_axis_formal_en](https://dev-automation-portfolio.pages.dev/case_study_verilog_axis_formal_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
+- AXI4-Stream DMA Pro ($149 / $349 USD): [Gumroad](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
