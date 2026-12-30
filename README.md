@@ -130,3 +130,18 @@ Both commercial tiers are priced **under $500 USD** for frictionless **corporate
 ## License
 
 This repository (`verilator5-ci-lite`) is released under the [MIT License](LICENSE).
+## Open Source Lite vs. Commercial Offline Suite
+
+| Capability | `verilator5-ci-lite` (Free OSS) | Commercial Offline Suite (`$249–$499 USD`) |
+| :--- | :--- | :--- |
+| Protocol / SVA Coverage | 1 minimal starter example | 9 clean-room SVA checkers (`bmc` & `cover` verified) |
+| Bug-Injection Verification | Manual | Negative fault-injection (`8/8` Pro #1, `11/11` Pro #2) |
+| SARIF 2.1.0 Code Scanning | Sample only (`benchmarks/open_rtl_signoff/`) | Native CLI generation + HTML/Markdown reports |
+| Supply-Chain Integrity | Git repo | `SHA256SUMS-v1.0.1.txt` + `RELEASE_MANIFEST.json` |
+| Expense & Procurement | N/A | 1-Page <$500 Card Kit & Itemized Receipt |
+
+- **Benchmark Harness**: [`benchmarks/open_rtl_signoff/`](benchmarks/open_rtl_signoff/README.md)
+- **Live Browser Demo**: [RegMap Local Studio (Offline)](https://dev-automation-portfolio.pages.dev/regmap_studio_en?utm_source=github_verilator5_ci_lite&utm_medium=readme&utm_campaign=regmap_studio)
+- **Case Study (98-file audit)**: [verilog-ethernet Offline Audit](https://dev-automation-portfolio.pages.dev/case_study_verilog_ethernet_audit_en?utm_source=github_verilator5_ci_lite&utm_medium=readme&utm_campaign=case_study)
+- **Corporate Expense Kit (<$500)**: [docs/CORPORATE_EXPENSE_JUSTIFICATION.md](docs/CORPORATE_EXPENSE_JUSTIFICATION.md)
+- **All-in-One Corporate Bundle ($499 USD)**: https://bikabun.gumroad.com/l/egoafz?utm_source=github_verilator5_ci_lite&utm_medium=readme&utm_campaign=all_in_one_corp

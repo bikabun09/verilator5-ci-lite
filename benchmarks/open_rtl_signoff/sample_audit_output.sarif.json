@@ -1,0 +1,74 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "rtl-verify",
+          "semanticVersion": "1.0.1",
+          "informationUri": "https://dev-automation-portfolio.pages.dev/rtl_verify_pro_en"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "PINNOTFOUND",
+          "level": "error",
+          "message": {
+            "text": "Parameter IODDR_STYLE passed to ssio_sdr_in is not declared (copy-paste remnant)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rtl/ssio_sdr_in_diff.v"
+                },
+                "region": {
+                  "startLine": 104
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "BLKSEQ",
+          "level": "warning",
+          "message": {
+            "text": "Blocking assignment '=' on sequential flip-flop td_sync_reg feeding CDC synchronizer."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rtl/ptp_td_leaf.v"
+                },
+                "region": {
+                  "startLine": 164
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "BLKSEQ",
+          "level": "warning",
+          "message": {
+            "text": "Blocking assignment '=' on sequential flip-flop inside always @(posedge ptp_clk) feeding CDC synchronizer."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "rtl/ptp_td_rel2tod.v"
+                },
+                "region": {
+                  "startLine": 127
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
