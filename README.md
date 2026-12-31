@@ -1,5 +1,18 @@
 # verilator5-ci-lite
 
+![Verilator 5 CI 8/8 negative-logic check in 2.14s](https://dev-automation-portfolio.pages.dev/assets/demo_verilator_ci_8of8_2s14.gif)
+
+### 10-Line Offline Quickstart
+```bash
+git clone https://github.com/bikabun09/verilator5-ci-lite.git
+cd verilator5-ci-lite
+make sim          # Verilator 5 offline build & smoke run
+make lint         # --Wall warning gate
+```
+- Honest tool comparison (airhdl / PeakRDL / RgGen, 100% USD): [`docs/HONEST_TOOL_COMPARISON.md`](docs/HONEST_TOOL_COMPARISON.md)
+- Release integrity verification: `sha256sum -c SHA256SUMS.txt`
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Verilator](https://img.shields.io/badge/Verilator-5.020%2B-brightgreen.svg)](https://verilator.org/)
 [![cocotb](https://img.shields.io/badge/cocotb-1.9.2-blueviolet.svg)](https://www.cocotb.org/)
