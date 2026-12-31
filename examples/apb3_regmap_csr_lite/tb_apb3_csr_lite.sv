@@ -4,7 +4,7 @@ module tb_apb3_csr_lite;
   logic [31:0] pwdata = 0, prdata;
   logic pready, pslverr;
 
-  always #5 pclk = ~pclk;
+  always #5 pclk <= ~pclk;
   apb3_csr_lite dut (.*);
 
   task automatic apb_write(input logic [7:0] a, input logic [31:0] d);
@@ -20,7 +20,7 @@ module tb_apb3_csr_lite;
     // Read back CTRL
     @(negedge pclk); psel = 1; pwrite = 0; penable = 0; paddr = 8'h00;
     @(negedge pclk); penable = 1; #1;
-    if (prdata !== 32'hDEAD_BEEF || pslverr) $fatal(1, "CTRL readback mismatch");
+    if (!pready || prdata !== 32'hDEAD_BEEF || pslverr) $fatal(1, "CTRL readback mismatch");
     // Unmapped address must assert PSLVERR
     @(negedge pclk); paddr = 8'hFC; #1;
     if (!pslverr) $fatal(1, "Expected PSLVERR on unmapped addr");
