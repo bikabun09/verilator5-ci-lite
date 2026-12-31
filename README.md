@@ -173,3 +173,7 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 - Free CDC / `.vlt` generator: [cdc_fifo_bug_triage_en](https://dev-automation-portfolio.pages.dev/cdc_fifo_bug_triage_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
 - `verilog-axis` 31-file audit: [case_study_verilog_axis_formal_en](https://dev-automation-portfolio.pages.dev/case_study_verilog_axis_formal_en?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
 - AXI4-Stream DMA Pro ($149 / $349 USD): [Gumroad](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=verilator5_ci_lite&utm_campaign=readme)
+
+## APB3 CSR Lite Example & RegMap Comparison
+- Run `make -C examples/apb3_regmap_csr_lite` to verify CTRL readback and unmapped `PSLVERR`.
+- See [`docs/REGMAP_GENERATOR_COMPARISON.md`](docs/REGMAP_GENERATOR_COMPARISON.md) for offline USD tool trade-offs.
