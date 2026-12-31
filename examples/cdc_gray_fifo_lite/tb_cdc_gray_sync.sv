@@ -11,7 +11,7 @@ module tb_cdc_gray_sync;
     .gray_sync_out(gray_out)
   );
 
-  always #5 clk = ~clk;
+  always #5 clk <= ~clk;
 
   initial begin
     repeat (2) @(posedge clk);
