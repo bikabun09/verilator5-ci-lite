@@ -1,0 +1,34 @@
+name: cocotb UART Scoreboard CI
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'examples/cocotb_uart_scoreboard_lite/**'
+      - '.github/workflows/cocotb_uart.yml'
+  pull_request:
+
+jobs:
+  uart-scoreboard:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: examples/cocotb_uart_scoreboard_lite
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Verilator 5 and cocotb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator make g++ python3-pip
+          python3 -m pip install --break-system-packages cocotb==1.9.2
+
+      - name: Verilator 5 Lint (-Wall --assert)
+        run: make lint
+
+      - name: cocotb UART Scoreboard PASS check
+        run: make test
+
+      - name: Fault-Injection Negative Check (BUG_CORRUPT_STOP)
+        run: make bug

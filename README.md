@@ -189,3 +189,5 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 ## Verilator 5 Compatible SVA & Negative Regression (`examples/sva_compat_macros_lite/`)
 - Run `make -C examples/sva_compat_macros_lite` to verify both clean `PASS` and injected `BUG_DROP_ACK` caught (`EXPECTED_FAIL_VERIFIED`).
 - Air-gapped / InfoSec policy & 100% USD corporate procurement: [`SECURITY.md`](SECURITY.md).
+
+- **cocotb UART Scoreboard (Verilator 5 + fault injection CI)**: [![cocotb UART Scoreboard CI](https://github.com/bikabun09/verilator5-ci-lite/actions/workflows/cocotb_uart.yml/badge.svg)](https://github.com/bikabun09/verilator5-ci-lite/actions/workflows/cocotb_uart.yml) — [`examples/cocotb_uart_scoreboard_lite/`](https://github.com/bikabun09/verilator5-ci-lite/tree/main/examples/cocotb_uart_scoreboard_lite)
