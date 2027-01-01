@@ -11,6 +11,7 @@ make lint         # --Wall warning gate
 ```
 - Honest tool comparison (airhdl / PeakRDL / RgGen, 100% USD): [`docs/HONEST_TOOL_COMPARISON.md`](docs/HONEST_TOOL_COMPARISON.md)
 - Release integrity verification: `sha256sum -c SHA256SUMS.txt`
+- Minimal Verilator 5 + cocotb + SVA demo & sample audit (100% offline): [`examples/axi4_stream_sva_lite/`](examples/axi4_stream_sva_lite/) · [`benchmarks/open_rtl_signoff/`](benchmarks/open_rtl_signoff/) · [Sample APB3/AXI4-Lite Audit Report](https://dev-automation-portfolio.pages.dev/sample_apb3_axi4lite_audit_report_en?utm_source=github&utm_medium=readme_top&utm_campaign=consulting_q1_2027)
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -177,3 +178,7 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 ## APB3 CSR Lite Example & RegMap Comparison
 - Run `make -C examples/apb3_regmap_csr_lite` to verify CTRL readback and unmapped `PSLVERR`.
 - See [`docs/REGMAP_GENERATOR_COMPARISON.md`](docs/REGMAP_GENERATOR_COMPARISON.md) for offline USD tool trade-offs.
+
+---
+
+**Need hands-on air-gapped help?** Book an **OSS RTL Health Check ($300–$450 USD, 2–3 days)** or **Turnkey Offline CI Harness ($900–$1,200 USD, 5–7 days)** — mutual standard NDA welcome, zero cloud uploads: [Sample Report & Methodology](https://dev-automation-portfolio.pages.dev/sample_apb3_axi4lite_audit_report_en?utm_source=github&utm_medium=readme_footer&utm_campaign=consulting_q1_2027) · [Async Request / Inquiry](https://github.com/bikabun09/verilator5-ci-lite/issues/new?template=usd_license_order.yml)
