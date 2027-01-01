@@ -29,8 +29,7 @@ Get a zero-warning Verilator 5 lint gate, a working cocotb APB3 smoke test, a Gi
 > - **Pro #2 — AXI4-Stream + SG-DMA + CDC Suite ($149 / $349):** [LP](https://dev-automation-portfolio.pages.dev/axi4_stream_dma_pro_en?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro) · [Gumroad](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme_top&utm_campaign=axi4s_dma_pro)
 > - **Pro #1 — AXI4-Lite/APB3 CI Framework ($99 / $249):** [LP](https://dev-automation-portfolio.pages.dev/verilator_ci_framework_en?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro) · [Gumroad](https://bikabun.gumroad.com/l/vorwzn?utm_source=github&utm_medium=readme_top&utm_campaign=verilator_ci_pro)
 > - **Spot RTL Audit & CI Setup ($299, 2 slots, best-effort 5–7 business days):** [Gumroad](https://bikabun.gumroad.com/l/qgnhky?utm_source=github&utm_medium=readme_top&utm_campaign=spot_audit_en)
-> - **Companion Offline Tool — RegMap Local Studio v1.0 (Air-Gapped Single-HTML Register Auditor, Pro $39 / Free $0+):** [Pro ($39)](https://bikabun.gumroad.com/l/jxsoev?utm_source=github&utm_medium=readme_top&utm_campaign=regmap_studio_en) · [Free ($0+)](https://bikabun.gumroad.com/l/zepef?utm_source=github&utm_medium=readme_top&utm_campaign=regmap_studio_free_en)
-> - **Japanese Practical Handbook (Zenn Book, ¥2,900):** [Verilator 5 + UVM + cocotb 実務ハンドブック](https://zenn.dev/bikabun06/books/verilator5-uvm-cocotb-handbook?utm_source=github&utm_medium=readme_top&utm_campaign=zenn_verilator_book)
+> - **Companion Offline Tool — RegMap Local Studio v1.0 (Air-Gapped Single-HTML Register Auditor, Pro $39 / Free $0+):** [Pro ($39)](https://bikabun.gumroad.com/l/jxsoev?utm_source=github&utm_medium=readme_top&utm_campaign=regmap_studio_en) · [Team ($149)](https://bikabun.gumroad.com/l/oajnuf?utm_source=github&utm_medium=readme_top&utm_campaign=regmap_studio_team_en) · [Free ($0+)](https://bikabun.gumroad.com/l/zepef?utm_source=github&utm_medium=readme_top&utm_campaign=regmap_studio_free_en)
 
 
 ---
@@ -182,3 +181,7 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 ---
 
 **Need hands-on air-gapped help?** Book an **OSS RTL Health Check ($300–$450 USD, 2–3 days)** or **Turnkey Offline CI Harness ($900–$1,200 USD, 5–7 days)** — mutual standard NDA welcome, zero cloud uploads: [Sample Report & Methodology](https://dev-automation-portfolio.pages.dev/sample_apb3_axi4lite_audit_report_en?utm_source=github&utm_medium=readme_footer&utm_campaign=consulting_q1_2027) · [Async Request / Inquiry](https://github.com/bikabun09/verilator5-ci-lite/issues/new?template=usd_license_order.yml)
+
+## Zero-Bubble AXI4-Stream Skid Buffer Lite (`examples/axi4s_skid_buffer_lite/`)
+- Run `make -C examples/axi4s_skid_buffer_lite` (Verilator 5.020 verified: `PASS: axi4s_skid_buffer_lite verified 50000 beats in 83229 cycles (full_rate_bubbles=0)`).
+- Need multi-clock CDC, SG-DMA, and 11/11 negative fault-injection? See [AXI4-Stream DMA Pro ($149 / $349 USD)](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme_skid&utm_campaign=axi4s_dma_pro) or [All-in-One Bundle ($199 / $499 USD)](https://bikabun.gumroad.com/l/egoafz?utm_source=github&utm_medium=readme_skid&utm_campaign=all_in_one_bundle).
