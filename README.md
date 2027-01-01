@@ -185,3 +185,7 @@ This repository (`verilator5-ci-lite`) is released under the [MIT License](LICEN
 ## Zero-Bubble AXI4-Stream Skid Buffer Lite (`examples/axi4s_skid_buffer_lite/`)
 - Run `make -C examples/axi4s_skid_buffer_lite` (Verilator 5.020 verified: `PASS: axi4s_skid_buffer_lite verified 50000 beats in 83229 cycles (full_rate_bubbles=0)`).
 - Need multi-clock CDC, SG-DMA, and 11/11 negative fault-injection? See [AXI4-Stream DMA Pro ($149 / $349 USD)](https://bikabun.gumroad.com/l/hystft?utm_source=github&utm_medium=readme_skid&utm_campaign=axi4s_dma_pro) or [All-in-One Bundle ($199 / $499 USD)](https://bikabun.gumroad.com/l/egoafz?utm_source=github&utm_medium=readme_skid&utm_campaign=all_in_one_bundle).
+
+## Verilator 5 Compatible SVA & Negative Regression (`examples/sva_compat_macros_lite/`)
+- Run `make -C examples/sva_compat_macros_lite` to verify both clean `PASS` and injected `BUG_DROP_ACK` caught (`EXPECTED_FAIL_VERIFIED`).
+- Air-gapped / InfoSec policy & 100% USD corporate procurement: [`SECURITY.md`](SECURITY.md).
