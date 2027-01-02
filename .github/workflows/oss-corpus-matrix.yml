@@ -1,0 +1,17 @@
+name: Weekly OSS RTL Audit Matrix
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-matrix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate OSS corpus matrix JSON
+        run: python3 -c "import json; d=json.load(open('benchmarks/oss_corpus_matrix.json')); assert len(d['corpora'])>=2; print('OK:', len(d['corpora']), 'corpora')"

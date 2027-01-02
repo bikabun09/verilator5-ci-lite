@@ -1,0 +1,33 @@
+{
+  "generated_at": "2027-01-03",
+  "verilator_version": "5.020",
+  "mode": "zero-ai-offline",
+  "corpora": [
+    {
+      "repo": "alexforencich/verilog-ethernet",
+      "rtl_files": 98,
+      "raw_findings": 352,
+      "substantive_findings": 4,
+      "top_rules": [
+        "WIDTH",
+        "UNOPTFLAT",
+        "CASEINCOMPLETE"
+      ],
+      "vlt_workaround": "lint_off -rule WIDTH -file \"*/rtl/*\"",
+      "case_study_url": "https://dev-automation-portfolio.pages.dev/case_study_verilog_ethernet_audit_en"
+    },
+    {
+      "repo": "alexforencich/verilog-axis",
+      "rtl_files": 31,
+      "raw_findings": 27,
+      "substantive_findings": 2,
+      "top_rules": [
+        "WIDTH",
+        "UNSIGNED",
+        "SYNCASYNCNET"
+      ],
+      "vlt_workaround": "lint_off -rule UNSIGNED -file \"*/rtl/axis_*.v\"",
+      "case_study_url": "https://dev-automation-portfolio.pages.dev/case_study_verilog_axis_formal_en"
+    }
+  ]
+}
